@@ -8,6 +8,8 @@ To start, upgrade the dependency:
   }
 ```
 
+Run `composer update` and then PHP Code Beautifier (phpcs) to fix a good chunk of the issues on your project.
+
 ## Sniff Renaming
 
 Various sniffs were renamed and/or moved. See [the guide here](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
