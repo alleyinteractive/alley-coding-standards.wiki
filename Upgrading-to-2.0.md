@@ -21,6 +21,12 @@ Various sniffs were renamed and/or moved. Please review the following guide and 
 | -------------- | -------------- |
 | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn` | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in` |
 
+The following bash script can search and replace the above sniffs in your code base to the new sniffs:
+
+```bash
+find . -path '*/vendor/*' -prune -o -type f -name "*.php" -exec sed -i 's/WordPressVIPMinimum\.Performance\.WPQueryParams\.PostNotIn/WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in/g' {} +
+```
+
 ## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
 
 Functions with unused method parameters will now throw errors in PHPCS. These issues cannot be fixed by `phpcbf` and will requiring a code change. To ignore these errors, you can exclude the rule in your PHPCS Configuration:
