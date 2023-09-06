@@ -8,6 +8,10 @@ To start, upgrade the dependency:
   }
 ```
 
+## Sniff Renaming
+
+Various sniffs were renamed and/or moved. See [the guide here](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
+
 ## `PSR12.Files.FileHeader.IncorrectOrder`
 
 Introduced with the new version, the order of your `use` statements must match [PSR 12 order](https://www.php-fig.org/psr/psr-12/):
