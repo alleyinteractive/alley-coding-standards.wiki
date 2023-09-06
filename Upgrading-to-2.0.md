@@ -2,6 +2,12 @@ Here are some "gotchas"/changes that are worth mentioning when upgrading to Alle
 
 To start, upgrade the dependency:
 
+```
+composer require alleyinteractive/alley-coding-standards:^2.0 --dev
+```
+
+You can also modify `composer.json` to:
+
 ```json
   "require-dev": {
     "alleyinteractive/alley-coding-standards": "^2.0"
