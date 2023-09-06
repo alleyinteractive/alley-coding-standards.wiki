@@ -7,3 +7,27 @@ To start, upgrade the dependency:
     "alleyinteractive/alley-coding-standards": "^2.0"
   }
 ```
+
+## `PSR12.Files.FileHeader.IncorrectOrder`
+
+Introduced with the new version, the order of your `use` statements must match [PSR 12 order](https://www.php-fig.org/psr/psr-12/):
+
+```php
+<?php
+namespace Vendor\Package;
+
+use Vendor\Package\{ClassA as A, ClassB, ClassC as C};
+use Vendor\Package\SomeNamespace\ClassD as D;
+
+use function Vendor\Package\{functionA, functionB, functionC};
+
+use const Vendor\Package\{ConstantA, ConstantB, ConstantC};
+
+class Foo extends Bar implements FooInterface {}
+```
+
+Note the order being:
+
+1. Class
+2. Function
+3. Constant
