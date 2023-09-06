@@ -21,11 +21,6 @@ Various sniffs were renamed and/or moved. Please review the following guide and 
 | -------------- | -------------- |
 | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn` | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in` |
 
-The following bash script can search and replace the above sniffs in your code base to the new sniffs:
-
-```bash
-find . -path '*/vendor/*' -prune -o -type f -name "*.php" -exec sed -i 's/WordPressVIPMinimum\.Performance\.WPQueryParams\.PostNotIn/WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in/g' {} +
-```
 
 ## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
 
