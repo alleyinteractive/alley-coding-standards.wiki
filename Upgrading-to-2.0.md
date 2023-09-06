@@ -26,8 +26,8 @@ use const Vendor\Package\{ConstantA, ConstantB, ConstantC};
 class Foo extends Bar implements FooInterface {}
 ```
 
-Note the order being:
+The important thing to note here the order being:
 
-1. Class
-2. Function
-3. Constant
+1. Classes
+2. Functions
+3. Constants
