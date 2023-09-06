@@ -12,7 +12,10 @@ Run `composer update` and then PHP Code Beautifier (`phpcbf`/`vendor/bin/phpcbf`
 
 ## Sniff Renaming
 
-Various sniffs were renamed and/or moved. See [the guide here](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
+Various sniffs were renamed and/or moved. Please review the following guide and CHANGELOG for more information (some sniffs are outlined below):
+
+- [WordPress Coding Standards Sniffs](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
+- [VIP Coding Standards Sniffs](https://github.com/Automattic/VIP-Coding-Standards/blob/HEAD/CHANGELOG.md#300---2023-09-05)
 
 ## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
 
