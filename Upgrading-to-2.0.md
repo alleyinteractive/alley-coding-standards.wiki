@@ -14,6 +14,22 @@ Run `composer update` and then PHP Code Beautifier (`phpcbf`/`vendor/bin/phpcbf`
 
 Various sniffs were renamed and/or moved. See [the guide here](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
 
+## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
+
+Functions with unused method parameters will now throw errors in PHPCS. These issues cannot be fixed by `phpcbf` and will requiring a code change. To ignore these errors, you can exclude the rule in your PHPCS Configuration:
+
+```xml
+<?xml version="1.0"?>
+<ruleset name="National Review">
+  <description>PHP_CodeSniffer standard for National Review.</description>
+
+  <!-- Include Alley Rules -->
+  <rule ref="Alley-Interactive">
+    <exclude name="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" />
+  </rule>
+</ruleset>
+```
+
 ## `PSR12.Files.FileHeader.IncorrectOrder`
 
 Introduced with the new version, the order of your `use` statements must match [PSR 12 order](https://www.php-fig.org/psr/psr-12/):
