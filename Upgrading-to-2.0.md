@@ -61,3 +61,19 @@ The important thing to note here the order being:
 1. Classes
 2. Functions
 3. Constants
+
+## Mixing Classes and Functions in the Same File
+
+The coding standards will now flag files that mix class and function definitions in the same file. As a general rule, this is a great practice and something we should follow. But alas: for old code bases, this tends to happen. You can ignore this rule globally or on a per-file basis, whatever is easier. Here is a global example:
+
+```xml
+<?xml version="1.0"?>
+<ruleset name="National Review">
+  <description>PHP_CodeSniffer standard for National Review.</description>
+
+  <!-- Include Alley Rules -->
+  <rule ref="Alley-Interactive">
+    <exclude name="Universal.Files.SeparateFunctionsFromOO.Mixed" />
+  </rule>
+</ruleset>
+```
