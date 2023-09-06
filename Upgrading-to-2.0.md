@@ -17,8 +17,8 @@ Various sniffs were renamed and/or moved. Please review the following guide and 
 - [WordPress Coding Standards Sniffs](https://github.com/WordPress/WordPress-Coding-Standards/wiki/Upgrade-Guide-to-WordPressCS-3.0.0-for-ruleset-maintainers#sniffs).
 - [VIP Coding Standards Sniffs](https://github.com/Automattic/VIP-Coding-Standards/blob/HEAD/CHANGELOG.md#300---2023-09-05)
 
-| Old | New |
-|-----------|
+| Old Sniff Name | New Sniff Name |
+| -------------- | -------------- |
 | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn` | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in` |
 
 ## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
