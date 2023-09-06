@@ -22,7 +22,7 @@ Various sniffs were renamed and/or moved. Please review the following guide and 
 | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn` | `WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in` |
 
 
-## `Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
+## `Generic.CodeAnalysis.UnusedFunctionParameter.Found`/`Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed`
 
 Functions with unused method parameters will now throw errors in PHPCS. These issues cannot be fixed by `phpcbf` and will requiring a code change. To ignore these errors, you can exclude the rule in your PHPCS Configuration:
 
@@ -33,7 +33,7 @@ Functions with unused method parameters will now throw errors in PHPCS. These is
 
   <!-- Include Alley Rules -->
   <rule ref="Alley-Interactive">
-    <exclude name="Generic.CodeAnalysis.UnusedFunctionParameter.FoundAfterLastUsed" />
+    <exclude name="Generic.CodeAnalysis.UnusedFunctionParameter" />
   </rule>
 </ruleset>
 ```
