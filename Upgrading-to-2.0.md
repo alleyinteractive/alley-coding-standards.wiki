@@ -8,7 +8,7 @@ To start, upgrade the dependency:
   }
 ```
 
-Run `composer update` and then PHP Code Beautifier (phpcs) to fix a good chunk of the issues on your project.
+Run `composer update` and then PHP Code Beautifier (`phpcbf`/`vendor/bin/phpcbf`) to fix a good chunk of the issues on your project.
 
 ## Sniff Renaming
 
